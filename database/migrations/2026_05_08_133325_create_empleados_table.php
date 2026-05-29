@@ -15,7 +15,6 @@ return new class extends Migration
             $table->id();
             $table->string('numero_documento')->unique();
             $table->string('nombres_apellidos');
-            $table->telefono('telefono')->unique();
             $table->timestamps();
         });
     }

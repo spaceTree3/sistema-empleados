@@ -12,8 +12,6 @@ return new class extends Migration
 public function up()
 {
     Schema::table('empleados', function (Blueprint $table) {
-            $table->string('numero_documento')->unique();
-            $table->string('nombres_apellidos');
             $table->string('telefono')->unique();
     });
 }
